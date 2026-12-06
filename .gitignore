@@ -1,0 +1,12 @@
+/数据/
+__pycache__/
+*.py[cod]
+*.log
+*.zip
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+.DS_Store
+Thumbs.db
